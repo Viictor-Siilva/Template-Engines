@@ -1,0 +1,17 @@
+<%- include('partials/header') %>
+
+<h2>Editar Produto</h2>
+
+<form action="/produtos/update/<%= produto.id %>" method="POST">
+  <label>Nome:<br/>
+    <input type="text" name="nome" value="<%= produto.nome %>" required />
+  </label>
+  <br/>
+  <label>Preço:<br/>
+    <input type="number" step="0.01" name="preco" value="<%= produto.preco %>" required />
+  </label>
+  <br/>
+  <button type="submit">Atualizar</button>
+</form>
+
+<%- include('partials/footer') %>

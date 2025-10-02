@@ -1,0 +1,33 @@
+<%- include('partials/header') %>
+
+<h2>Lista de Produtos</h2>
+
+<% if (produtos.length === 0) { %>
+  <p>Nenhum produto cadastrado.</p>
+<% } else { %>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Preço (R$)</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% produtos.forEach(function(p){ %>
+        <tr>
+          <td><%= p.id %></td>
+          <td><%= p.nome %></td>
+          <td><%= p.preco.toFixed(2) %></td>
+          <td>
+            <a href="/produtos/editar/<%= p.id %>">Editar</a> |
+            <a href="/produtos/delete/<%= p.id %>" onclick="return confirm('Excluir produto?')">Excluir</a>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } %>
+
+<%- include('partials/footer') %>

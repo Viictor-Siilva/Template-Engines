@@ -1,0 +1,20 @@
+{
+  "name": "crud-produtos",
+  "version": "1.0.0",
+  "description": "CRUD de Produtos - Node.js + Express + EJS + MySQL (exercício)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "mysql2": "^3.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "author": "",
+  "license": "ISC"
+}
